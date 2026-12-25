@@ -1,0 +1,6 @@
+{
+  "name": "The Gemini Word Challenge (GWC)",
+  "description": "เกมตอบคำถามสะสมคะแนนภาษาไทยสำหรับนักเรียน 3 หมวดหมู่ พร้อมระบบจับเวลา คำอธิบายเฉลย และบันทึกคะแนนสูงสุดในเบราว์เซอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
